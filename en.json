@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Electric lab",
+    "description": "A free-wiring electrical and low-voltage electronics simulator in the session sidebar. Drag a three-phase supply, breaker, single-phase kWh meter, 100A CT ammeter, contactors, buttons, thermal relay and motor onto the canvas; also available are a 1–15V adjustable supply, editable resistors/capacitors, silicon/Zener/LED diodes, NPN/PNP transistors, AND/OR/NOT/NAND/NOR/XOR/XNOR gates, an NE555 timer and an op-amp. The LED has a red/orange/yellow/green/blue/white palette with a different forward voltage for each colour. Drag between terminals to wire; the board solves coil voltages, contact states, self-holding and interlocking in real time, turns the motor by the actual phase sequence, and shows conduction, LED glow, logic levels and the 555 RC oscillation. Includes forward/reverse interlock, self-holding, jog, kWh-metering, LED current-limit and 555 blinker templates. Everything is computed locally in the page; the board is stored in browser localStorage only and never sent anywhere.",
+    "detail": "docs/DETAIL.en.md"
+  },
+  "view": {
+    "label": "Electric lab"
+  }
+}
